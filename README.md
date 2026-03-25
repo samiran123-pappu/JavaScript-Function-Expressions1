@@ -1,6 +1,6 @@
 # Key Differences
-## Syntax:
 ```bash
+Syntax:
 Function declarations require a name. Function expressions can be anonymous.
 Hoisting:
 Function declarations are hoisted. Function expressions are not.
